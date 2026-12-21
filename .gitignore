@@ -1,3 +1,10 @@
 *.doc
 *.docx
 *.gdoc
+
+# Track .obisidian folder without noisy diffs and preventing sync conflicts
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/graph.json
+.obsidian/cache
+.obsidian/plugins/*/data.json
