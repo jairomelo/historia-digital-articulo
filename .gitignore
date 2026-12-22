@@ -8,3 +8,7 @@
 .obsidian/graph.json
 .obsidian/cache
 .obsidian/plugins/*/data.json
+
+# Additional folder to exclude from workspace
+
+Source/
