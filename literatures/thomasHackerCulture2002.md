@@ -9,8 +9,9 @@ zotero-key: 8RDZTIZC
 
 [Zotero](zotero://select/library/items/8RDZTIZC) 
 
-p.5: " Hacking, as Gibson's work demonstrates, is more about the imagination, the creative uses of technology, and our ability to comment on culture than about any tool, computer, or mechanism."
-p. 5: " The current image of the hacker blends high-tech wizardry and criminality." ^1984c0
+(P. 5)
+" Hacking, as Gibson's work demonstrates, is more about the imagination, the creative uses of technology, and our ability to comment on culture than about any tool, computer, or mechanism."
+" The current image of the hacker blends high-tech wizardry and criminality." ^1984c0
 ## Annotations
 
 ```zotquery
