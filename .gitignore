@@ -12,3 +12,9 @@
 # Additional folder to exclude from workspace
 
 Source/
+
+
+
+
+# Ignore Smart Environment folder
+.smart-env
