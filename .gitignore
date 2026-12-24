@@ -1,6 +1,7 @@
 *.doc
 *.docx
 *.gdoc
+__pycache__
 
 # Track .obisidian folder without noisy diffs and preventing sync conflicts
 .obsidian/workspace.json
