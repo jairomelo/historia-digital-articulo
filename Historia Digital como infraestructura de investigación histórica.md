@@ -104,7 +104,7 @@
 
 ## Lista de revisión rápida
 
-- [ ] `12.closing.md`: corregir `"Max Kennan"` → `"Max Kemman"`.
+- [x] `12.closing.md`: corregir `"Max Kennan"` → `"Max Kemman"`.
 - [ ] `1.md`: convertir citas usadas como sujeto (`[@crymble...]`, `[@pons2013]`) a citas narrativas.
 - [ ] `4.md`: resolver marcador `(*desarrollar con [[key-authors/Peter-Galison]]*)`.
 - [ ] `6.md`: decidir si `[[notes/trayectorias-afro|note: comunidades asimétricas]]` se resume en una línea o se reserva para un estudio de caso posterior.
