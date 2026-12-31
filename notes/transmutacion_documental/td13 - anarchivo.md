@@ -1,0 +1,11 @@
+Esta tendencia, denominada por algunos como 'anarchivismo', parte de hacer realidad los cuestionamientos teóricos de Foucault y Derrida al archivo como discurso, y reivindican al 'anarchivo' como un discurso vivo que no se manifiesta únicamente a través de la documentación, sino que puede ser entendido como la ciudad misma, la conversación, el juego, la memoria. En este sentido, son los mismos sujetos memóricos los que definen tanto lo que merece conservarse, como las formas en que puede  preservarse.
+
+Ante lo anterior, es relevante indicar que la relación archivo/anarchivo es dicotómica por esencia. El archivo busca preservar y garantizar la inmutabilidad y originalidad de los documentos. Los esfuerzos del archivo están encaminados en implementar procesos físicos que conserven el soporte que contiene el testimonio, llámese papel, cinta, roca o cualquier otro material. La tarea propia del archivista es la de curar, y esto tiene algo del sentido heideggeriano del sorge, ya que invoca al mirar hacia adelante del futuro del documento y hasta cierto punto ‘angustiarse’ por su posible desaparición, robo o destrucción. Cualquiera que haya accedido a un archivo, sabe que sin importar sus características arquitectónicas, el edificio de archivo está diseñado kafkianamente para evitar que cualquiera pueda acceder directamente al documento. A las puertas del archivo, el historiador debe despojarse de cualquier objeto que arbitrariamente se considere puede vulnerar al soporte o el contenido del documento: tintas indelebles, pegamentos, tijeras, bisturíes, y en algunos (ya los menos) cámaras u otro dispositivo tecnológico. 
+
+  
+
+Por otro lado, en el ‘anarchivo’ la entidad  es la memoria, y en este sentido, se asume con menor cuidado o angustia. 
+
+  
+
+Sin embargo, el ‘anarchivo’ no es el encargado de la memoria histórica, fundamental en términos legales para acciones que repercuten en procesos de justicia y reconciliación. Si lo vemos de una manera simplista, podríamos usar a Halbwachs y asumir que el ‘anarchivo’ se enfoca en la memoria colectiva, mientras el archivo se limita a la memoria histórica.

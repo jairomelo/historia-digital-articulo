@@ -1,0 +1,7 @@
+En este primer ejemplo, quisiera presentar el archivo de discursos del presidente Álvaro Uribe Vélez, quien gobernó en Colombia desde 2002 hasta 2010. Es posible acceder a la versión original a través de la dirección http://historico.presidencia.gov.co/, y existe una versión archivada en el Internet Archive con capturas que empezaron desde octubre del 2015. El sitio en sí mismo corresponde a la última versión del sitio web de la presidencia de la república de Colombia, por lo que es posible también rastrear el histórico a través de las capturas que realizó el Internet Archive entre 2002 y 2010 al sitio http://web.presidencia.gov.co. Ahora bien, a pesar de que el sitio ha estado inactivo por más de una década, todavía es posible consultar el conjunto de discursos que se publicaron durante los dos periodos presidenciales de Uribe Vélez.
+
+En términos del objeto digital, lo que encontramos es que el contenido y el código (la capa visible y la invisible) no difieren significativamente. De hecho, si se observa la imagen 1, más allá del uso de códigos html para los caracteres especiales (p. ej: &aacute; para el caracter á), el texto puede leerse de manera natural.
+
+![[Pasted image 20261230233423.png]]
+> Imagen 1. Fragmento del código fuente asociado con el discurso “Palabras del Presidente Uribe en Consejo Comunal de Gobierno # 5-Bucaramanga, Santander” (31 de agosto de 2002) proveniente de [http://historico.presidencia.gov.co/discursos/discursos2002/agosto/cc_bmanga.htm](http://historico.presidencia.gov.co/discursos/discursos2002/agosto/cc_bmanga.htm)
+
