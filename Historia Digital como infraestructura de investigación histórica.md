@@ -20,11 +20,11 @@
 > - **Anclar temporalmente a fines de los 1990:** `2.md` arranca en 2005–2006; sumar referencia a la eclosión experimental temprana (uso de fuentes digitales/digitalizadas para investigación, colección y publicación).
 > - **Lecturas sugeridas (ZotSeek):** `Hedstrom (1997 [1998])` (preservación digital y obsolescencia temprana), `Rosenzweig (2003)` (paso de escasez a abundancia y rol temprano de archivistas/bibliotecarios), `Presner (c. 2010)` (primera ola HD a fines de los 1990–2000) y `Meroño-Peñuela et al. (2015)` (agenda histórica de los 1990 sobre el ciclo de vida de la información histórica). Opcional: `Ayers (1999)` y `Romein et al. (2020)`.
 
-![[notes/section_1/0.opening.md]]
+![[0.opening]]
 
-![[notes/section_1/1.md]]
+![[1]]
 
-![[notes/section_1/2.md]]
+![[2]]
 
 ---
 
@@ -37,11 +37,11 @@
 > - **Añadir ~50 palabras:** conectar explícitamente los ciclos de financiamiento, el costo de mantenimiento del software y el auge de **SaaS y computación en la nube** con la plataformización y el giro hacia la GDI/RDM.
 > - **Lecturas sugeridas (ZotSeek):** `Pawlicka-Deger (2022)`, `Presner (c. 2010)` (nube y plataformas corporativas que convierten a académicos y bibliotecarios en consumidores), `Kaßel & Köntges (2020)` (servicios en la nube centralizados frente a soberanía de datos), `Otis (2023)` *(o `Kirby (2018)`, caso Sophie 2.0 con texto completo)* (financiamiento y sostenibilidad), y `Trace (2022)` (puente hacia mantenimiento e infraestructura archivística).
 
-![[notes/section_1/6.md]]
+![[6]]
 
-![[notes/section_1/7.md]]
+![[7]]
 
-![[notes/section_1/8.md]]
+![[8]]
 
 ---
 
@@ -54,11 +54,11 @@
 > - **Añadir 1 oración puente:** justificar por qué resulta útil adaptar un ciclo de vida *biomédico* (`cioffiHarvardBiomedicalResearch2023`) pese al contraste con el laboratorio húmedo en `10.md`.
 > - **Lecturas sugeridas (ZotSeek):** `Meroño-Peñuela et al. (2015)` (genealogía del ciclo de vida de la información histórica vía Boonstra et al. 2004), `Jiang et al. (2025)` (revisión comparativa interdisciplinar de modelos RDLC para justificar `Figura 1`) y `Hanke et al. (2021)` (GDI/RDM descentralizada frente a plataformas en la nube).
 
-![[notes/section_1/9.md]]
+![[9]]
 
-![[notes/section_1/10.md]]
+![[10]]
 
-![[notes/section_1/11.md]]
+![[11]]
 
 ---
 
@@ -72,16 +72,16 @@
 > - **Ajustar `12.closing.md`:** corregir `"Max Kennan"` → `"Max Kemman"` y evaluar si el estilo de *Historia Mexicana* requiere mantener el inglés original en `[^8]`.
 > - **Lecturas sugeridas (ZotSeek):** `Rosenzweig (2003)` y `Hedstrom (1997 [1998])` (brecha/alianza histórica entre humanistas, preservadores/archivistas y comunidad científica), y `Presner (c. 2010)` (colaboración entre humanistas, tecnólogos, bibliotecarios, especialistas de la información y cientistas de la computación). Opcional: `Manoff (2006)`.
 
-![[notes/section_1/3.md]]
+![[3]]
 
-![[notes/section_1/4.md]]
+![[notes/section_3/4]]
 
-![[notes/section_1/5.md]]
+![[5]]
 
-> [!note] Fragmento por mover desde [[notes/section_1/6.md]]
+> [!note] Fragmento por mover desde [[6]]
 > Insertar aquí el tramo sobre negociación, manejo del conflicto y relaciones de poder asimétricas (`kemmanTradingZonesDigital2021`, pp. 114–132) y decidir qué hacer con [[notes/trayectorias-afro]].
 
-![[notes/section_1/12.closing.md]]
+![[12.closing]]
 
 ---
 
